@@ -1,6 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 >
-> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/cacti-hop/), or [browse all samples](https://explore-in-hmos.github.io/).
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/cacti-hop/), or [browse all samples](https://explore-in-hmos.github.io/). New here? Read the [introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6).
 
 # Cacti Hop
 Jump, hop, and dodge your way across the desert in CactiHop! Leap over prickly cacti, avoid tricky obstacles, and see how far you can go. Simple to play, but hard to master—perfect for quick fun or a high-score challenge.
